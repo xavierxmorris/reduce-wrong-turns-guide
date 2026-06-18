@@ -1,0 +1,21 @@
+# Generated plan renders
+*.plan.html
+plan.html
+
+# Secrets / local agent overrides
+.env
+.env.*
+CLAUDE.local.md
+.codex-log/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
